@@ -1,4 +1,4 @@
-# Hi, I'm Purav Desai 👋
+# Hi, I'm Purav Desai 
 
 Final-year B.Tech Information Technology student at **SCET, Surat, India** (expected May 2027). I build practical software, data systems, and applied-AI projects—from analytics pipelines and forecasting workflows to API-backed tools and agentic applications.
 
